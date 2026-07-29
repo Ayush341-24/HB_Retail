@@ -1,0 +1,158 @@
+import { StoreInfo, CategoryCard, CollectionItem } from '../types';
+
+export const STORE_INFO: StoreInfo = {
+  name: 'Hanuman Prasad Bihari Lal',
+  tagline: 'Draping Generations in Timeless Tradition & Royal Heritage',
+  sinceYear: '1968',
+  address: {
+    line1: '124, Heritage Textile Market',
+    line2: 'Opposite Clock Tower, Main Chowk',
+    city: 'Varanasi / Old City Heritage District',
+    landmark: 'Near Golden Temple Gate',
+    pincode: '221001',
+  },
+  phone: '+91 98765 43210',
+  whatsapp: '+91 98765 43210',
+  email: 'contact@hpblclothing.com',
+  businessHours: {
+    weekdays: 'Monday – Saturday: 10:30 AM – 8:30 PM',
+    sunday: 'Sunday: Closed (Available for Private Appointments)',
+  },
+  socials: {
+    instagram: 'https://instagram.com/hpbl_clothing_placeholder',
+    facebook: 'https://facebook.com/hpbl_clothing_placeholder',
+    youtube: 'https://youtube.com/hpbl_clothing_placeholder',
+    pinterest: 'https://pinterest.com/hpbl_clothing_placeholder',
+  },
+};
+
+export const CATEGORIES: CategoryCard[] = [
+  {
+    id: 'Sarees',
+    title: 'Royal Sarees',
+    tagline: 'Handcrafted Heritage Drapes',
+    description: 'Pure Kanjeevaram, Silk Banarasi, Chanderi, Organza & Tussar weaves crafted by master artisans.',
+    image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=800',
+    itemCount: '250+ Masterpieces',
+    featuredFabric: 'Pure Zari Silk',
+  },
+  {
+    id: 'Ethnic Wear',
+    title: 'Ethnic & Bridal Couture',
+    tagline: 'Celebration Ensembles',
+    description: 'Heavy hand-embroidered Lehengas, Designer Anarkalis, and Grand Festal Silk Sets.',
+    image: 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=800',
+    itemCount: '180+ Designs',
+    featuredFabric: 'Velvet & Raw Silk',
+  },
+  {
+    id: "Men's Wear",
+    title: "Men's Royal Attire",
+    tagline: 'Regal Groomsmen & Festal Wear',
+    description: 'Hand-woven Sherwanis, Bandhgala Jackets, Raw Silk Kurta Sets & Zari Dupattas.',
+    image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800',
+    itemCount: '120+ Curated Styles',
+    featuredFabric: 'Jacquard & Chanderi',
+  },
+  {
+    id: "Women's Wear",
+    title: "Women's Designer Wear",
+    tagline: 'Contemporary Heritage',
+    description: 'Modern Indo-Western fusion wear, draped sarees, flowy georgette sets, and silk tunics.',
+    image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=800',
+    itemCount: '150+ Ready Ensembles',
+    featuredFabric: 'Chiffon & Muslin',
+  },
+];
+
+export const FEATURED_ITEMS: CollectionItem[] = [
+  {
+    id: 'item-1',
+    title: 'Royal Crimson Banarasi Zari Saree',
+    category: 'Sarees',
+    fabric: '100% Pure Katan Silk',
+    weave: 'Kadwa Brocade Handloom',
+    description: 'Intricately woven in gold and silver tested zari with traditional floral kadwa jaal motifs along royal borders.',
+    highlights: ['Pure Silk Mark Certified', 'Handloom Woven', 'Real Zari Borders', 'Includes Matching Blouse Fabric'],
+    image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=800',
+    badge: 'Heritage Heirloom',
+  },
+  {
+    id: 'item-2',
+    title: 'Kanjeevaram Temple Border Golden Silk Saree',
+    category: 'Sarees',
+    fabric: 'Mulberry Mulberry Silk',
+    weave: 'Korvai Double Warp Temple Weave',
+    description: 'A majestic emerald and gold Kanjeevaram saree featuring contrasting korvai borders and rich pallu.',
+    highlights: ['Authentic Kanchipuram Weave', 'Pure Gold Tested Thread', 'Heavy Pallu Art', 'Legacy Family Heirlooms'],
+    image: 'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&q=80&w=800',
+    badge: 'Bridal Bestseller',
+  },
+  {
+    id: 'item-3',
+    title: 'Imperial Velvet & Raw Silk Bridal Lehenga',
+    category: 'Ethnic Wear',
+    fabric: 'Micro Velvet & Handloom Raw Silk',
+    weave: 'Zardozi & Dabka Needlework',
+    description: 'Deep ruby maroon bridal lehenga featuring hand-stitched zardozi embroidery, gota patti work, and twin dupattas.',
+    highlights: ['Hand Embroidered', 'Twin Net & Silk Dupattas', 'Custom Tailoring Available', 'Royal Flare (4.5m)'],
+    image: 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=800',
+    badge: 'Bespoke Couture',
+  },
+  {
+    id: 'item-4',
+    title: 'Groom’s Heritage Ivory Embroidered Sherwani',
+    category: "Men's Wear",
+    fabric: 'Raw Silk & Tussar Blend',
+    weave: 'Ari & Metallic Thread Embroidery',
+    description: 'Architectural royal sherwani with intricate tone-on-tone embroidery, regal buttons, paired with a pleated zari stole.',
+    highlights: ['Tailored Fit', 'Includes Kurta, Churidar & Stole', 'Metallic Brocade Buttons', 'Custom In-store Fitting'],
+    image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800',
+    badge: 'Royal Wedding',
+  },
+  {
+    id: 'item-5',
+    title: 'Pastel Organza Hand-Painted Saree',
+    category: 'Sarees',
+    fabric: 'Pure Sheer Organza Silk',
+    weave: 'Hand-Painted Floral with Hand-Stitched Scalloped Zari Border',
+    description: 'Lightweight, translucent organza saree rendered with delicate botanical artwork and fine zari scallop finishing.',
+    highlights: ['Hand Painted Artwork', 'Featherlight Comfort', 'Modern Festive Look', 'Designer Cut Blouse Piece'],
+    image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=800',
+    badge: 'Contemporary Classic',
+  },
+  {
+    id: 'item-6',
+    title: 'Midnight Blue Silk Bandhgala Suit',
+    category: "Men's Wear",
+    fabric: 'Pure Italian Silk Brocade',
+    weave: 'Jodhpur Heritage Cut',
+    description: 'Structured Bandhgala jacket featuring regal mandarin collar, brass lion crest buttons, and tailored trousers.',
+    highlights: ['Structured Shoulder Pad', 'Hand Finished Lining', 'Heritage Button Set', 'Occasion Wear'],
+    image: 'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&q=80&w=800',
+    badge: 'Formal Elegance',
+  },
+];
+
+export const HERITAGE_PILLARS = [
+  {
+    title: '55+ Years of Legacy',
+    description: 'Serving generations of families across India with unwavering commitment to pure textiles and honest pricing.',
+    icon: 'Award',
+  },
+  {
+    title: '100% Handloom & Silk Mark',
+    description: 'Every thread in our boutique is ethically sourced from certified master weavers across Banaras, Kanchipuram, and Chanderi.',
+    icon: 'ShieldCheck',
+  },
+  {
+    title: 'Master Craftsmen Weaves',
+    description: 'Collaborating directly with over 400 weaver families to preserve endangered Indian textile traditions.',
+    icon: 'Sparkles',
+  },
+  {
+    title: 'Warm Family Hospitality',
+    description: 'A relaxed, air-conditioned retail lounge experience with dedicated saree drapers and personal stylists.',
+    icon: 'HeartHandshake',
+  },
+];
